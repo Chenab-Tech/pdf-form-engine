@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pkl
+*.log
+
+# Virtual Environment
+venv/
+env/
+ENV/
+*.env
+*.pdf
+# PyInstaller
+dist/
+build/
+*.spec
+
+# Byte-compiled / cache
+*.egg-info/
+.eggs/
+*.egg
+
+# IDE / Editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# PDFs / outputs
+fillable.pdf
+filled.pdf
+final.pdf
+
+# Misc
+*.swp

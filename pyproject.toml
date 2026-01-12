@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-form-engine"
+version = "0.1.0"
+description = "CLI tool to create and fill PDF AcroForms using PyMuPDF"
+requires-python = ">=3.8"
+dependencies = [
+    "pymupdf>=1.22.0",
+    "click>=8.0"
+]
+
+[project.scripts]
+pdf-form-engine = "pdf_form_engine.__main__:cli"
